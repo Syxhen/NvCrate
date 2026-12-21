@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="NvCrate.App.Controls.EmptyStateCard"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border Style="{StaticResource CardBorderStyle}">
+        <VisualStateManager.VisualStateGroups>
+            <VisualStateGroup x:Name="ToneStates">
+                <VisualState x:Name="AccentTone">
+                    <VisualState.Setters>
+                        <Setter Target="StateIcon.Foreground" Value="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="SuccessTone">
+                    <VisualState.Setters>
+                        <Setter Target="StateIcon.Foreground" Value="{ThemeResource SystemFillColorSuccessBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="MutedTone">
+                    <VisualState.Setters>
+                        <Setter Target="StateIcon.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+            </VisualStateGroup>
+        </VisualStateManager.VisualStateGroups>
+
+        <StackPanel Orientation="Horizontal" Spacing="12" Padding="4">
+            <FontIcon x:Name="StateIcon" Glyph="{x:Bind Glyph, Mode=OneWay}" FontSize="24" />
+            <StackPanel Spacing="2">
+                <TextBlock Text="{x:Bind Title, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                <TextBlock
+                    Text="{x:Bind Subtitle, Mode=OneWay}"
+                    Style="{StaticResource MutedCaptionStyle}"
+                    TextWrapping="Wrap" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>
+

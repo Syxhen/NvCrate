@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="NvCrate.App.Controls.MetricCard"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border Style="{StaticResource CardBorderStyle}">
+        <StackPanel Spacing="6">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <FontIcon
+                    Glyph="{x:Bind Glyph, Mode=OneWay}"
+                    FontSize="16"
+                    Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                <TextBlock
+                    Text="{x:Bind Label, Mode=OneWay}"
+                    Style="{StaticResource MutedCaptionStyle}" />
+            </StackPanel>
+            <TextBlock
+                Text="{x:Bind PrimaryText, Mode=OneWay}"
+                Style="{StaticResource BodyStrongTextBlockStyle}"
+                TextTrimming="CharacterEllipsis"
+                TextWrapping="Wrap" />
+            <TextBlock
+                Text="{x:Bind SecondaryText, Mode=OneWay}"
+                Style="{StaticResource MutedCaptionStyle}"
+                TextTrimming="CharacterEllipsis"
+                Visibility="{x:Bind SecondaryText, Converter={StaticResource NullToVis}, Mode=OneWay}" />
+        </StackPanel>
+    </Border>
+</UserControl>
+

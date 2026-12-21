@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="NvCrate.App.Views.CachesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:NvCrate.App.Controls"
+    xmlns:vm="using:NvCrate.App.ViewModels"
+    NavigationCacheMode="Required">
+
+    <ScrollViewer Padding="24,16,24,32" HorizontalScrollMode="Disabled" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Spacing="16" MaxWidth="1120" HorizontalAlignment="Stretch">
+
+            <StackPanel Spacing="4">
+                <TextBlock x:Uid="CachesHeader" Style="{StaticResource TitleTextBlockStyle}" />
+                <TextBlock
+                    x:Uid="CachesSubheader"
+                    Style="{StaticResource BodyTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    TextWrapping="Wrap" />
+            </StackPanel>
+
+            <!-- Action toolbar -->
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button
+                    Style="{StaticResource AccentButtonStyle}"
+                    Command="{x:Bind ViewModel.ClearSelectedCommand}"
+                    IsEnabled="{x:Bind ViewModel.HasSelection, Mode=OneWay}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE74D;" FontSize="14" />
+                        <TextBlock x:Uid="BtnClearSelectedCaches" />
+                    </StackPanel>
+                </Button>
+
+                <Button
+                    Command="{x:Bind ViewModel.ScanCommand}"
+                    IsEnabled="{x:Bind ViewModel.IsScanning, Converter={StaticResource InverseBool}, Mode=OneWay}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE72C;" FontSize="14" />
+                        <TextBlock x:Uid="BtnRescanCaches" />
+                    </StackPanel>
+                </Button>
+
+                <Button x:Uid="BtnSelectAllCaches" Command="{x:Bind ViewModel.SelectAllCommand}" />
+                <Button x:Uid="BtnClearCacheSelection" Command="{x:Bind ViewModel.ClearSelectionCommand}" />
+            </StackPanel>
+
+            <!-- Summary metrics -->
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <controls:MetricCard
+                    Grid.Column="0"
+                    Glyph="&#xEDA2;"
+                    Label="{x:Bind ViewModel.TotalSizeLabel}"
+                    PrimaryText="{x:Bind ViewModel.TotalSizeText, Mode=OneWay}" />
+
+                <controls:MetricCard
+                    Grid.Column="1"
+                    Glyph="&#xE8A5;"
+                    Label="{x:Bind ViewModel.TotalFilesLabel}"
+                    PrimaryText="{x:Bind ViewModel.TotalFilesText, Mode=OneWay}" />
+
+                <controls:MetricCard
+                    Grid.Column="2"
+                    Glyph="&#xE74D;"
+                    Label="{x:Bind ViewModel.SelectedSizeLabel}"
+                    PrimaryText="{x:Bind ViewModel.SelectedSizeText, Mode=OneWay}" />
+            </Grid>
+
+            <ProgressBar
+                IsIndeterminate="True"
+                Visibility="{x:Bind ViewModel.IsScanning, Converter={StaticResource BoolToVis}, Mode=OneWay}" />
+
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.Caches, Mode=OneWay}">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="8" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ShaderCacheRowViewModel">
+                        <Border Style="{StaticResource CardBorderStyle}" Padding="16,12">
+                            <Grid ColumnSpacing="14">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+
+                                <CheckBox
+                                    Grid.Column="0"
+                                    MinWidth="0"
+                                    VerticalAlignment="Center"
+                                    IsEnabled="{x:Bind CanSelect}"
+                                    IsChecked="{x:Bind IsSelected, Mode=TwoWay}" />
+
+                                <StackPanel Grid.Column="1" Spacing="3">
+                                    <StackPanel Orientation="Horizontal" Spacing="8">
+                                        <TextBlock Text="{x:Bind Title}" Style="{StaticResource BodyStrongTextBlockStyle}" VerticalAlignment="Center" />
+                                        <Border
+                                            Padding="6,2"
+                                            CornerRadius="4"
+                                            Background="{ThemeResource SystemFillColorCautionBackgroundBrush}"
+                                            Visibility="{x:Bind RequiresElevation, Converter={StaticResource BoolToVis}}">
+                                            <TextBlock
+                                                x:Uid="BadgeAdminRequired"
+                                                Style="{StaticResource CaptionTextBlockStyle}"
+                                                Foreground="{ThemeResource SystemFillColorCautionBrush}" />
+                                        </Border>
+                                    </StackPanel>
+                                    <TextBlock Text="{x:Bind Description}" Style="{StaticResource MutedCaptionStyle}" TextWrapping="Wrap" />
+                                    <TextBlock Text="{x:Bind FolderPath}" Style="{StaticResource MutedCaptionStyle}" TextTrimming="CharacterEllipsis" />
+                                </StackPanel>
+
+                                <StackPanel Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                    <TextBlock Text="{x:Bind SizeText}" Style="{StaticResource BodyStrongTextBlockStyle}" HorizontalAlignment="Right" />
+                                    <TextBlock Text="{x:Bind FileCountText}" Style="{StaticResource MutedCaptionStyle}" HorizontalAlignment="Right" />
+                                </StackPanel>
+
+                                <Button
+                                    Grid.Column="3"
+                                    x:Uid="BtnOpenCacheFolder"
+                                    VerticalAlignment="Center"
+                                    IsEnabled="{x:Bind Exists}"
+                                    Tag="{x:Bind}"
+                                    Click="OpenFolder_Click" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+
+            <InfoBar
+                x:Uid="CachesTipBanner"
+                IsOpen="True"
+                IsClosable="False"
+                Severity="Informational" />
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>
+

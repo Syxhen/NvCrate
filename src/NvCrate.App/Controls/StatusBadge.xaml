@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="NvCrate.App.Controls.StatusBadge"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border
+        x:Name="PillBorder"
+        CornerRadius="4"
+        Padding="6,2"
+        Background="{ThemeResource SystemFillColorNeutralBackgroundBrush}"
+        AutomationProperties.Name="{x:Bind Label, Mode=OneWay}">
+        <VisualStateManager.VisualStateGroups>
+            <VisualStateGroup x:Name="StatusStates">
+                <VisualState x:Name="UpToDate">
+                    <VisualState.Setters>
+                        <Setter Target="PillBorder.Background" Value="{ThemeResource SystemFillColorSuccessBackgroundBrush}" />
+                        <Setter Target="PillIcon.Foreground" Value="{ThemeResource SystemFillColorSuccessBrush}" />
+                        <Setter Target="PillText.Foreground" Value="{ThemeResource SystemFillColorSuccessBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="UpdateAvailable">
+                    <VisualState.Setters>
+                        <Setter Target="PillBorder.Background" Value="{ThemeResource SystemFillColorAttentionBackgroundBrush}" />
+                        <Setter Target="PillIcon.Foreground" Value="{ThemeResource SystemFillColorAttentionBrush}" />
+                        <Setter Target="PillText.Foreground" Value="{ThemeResource SystemFillColorAttentionBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="MissingLocally">
+                    <VisualState.Setters>
+                        <Setter Target="PillBorder.Background" Value="{ThemeResource SystemFillColorCautionBackgroundBrush}" />
+                        <Setter Target="PillIcon.Foreground" Value="{ThemeResource SystemFillColorCautionBrush}" />
+                        <Setter Target="PillText.Foreground" Value="{ThemeResource SystemFillColorCautionBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Critical">
+                    <VisualState.Setters>
+                        <Setter Target="PillBorder.Background" Value="{ThemeResource SystemFillColorCriticalBackgroundBrush}" />
+                        <Setter Target="PillIcon.Foreground" Value="{ThemeResource SystemFillColorCriticalBrush}" />
+                        <Setter Target="PillText.Foreground" Value="{ThemeResource SystemFillColorCriticalBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Neutral">
+                    <VisualState.Setters>
+                        <Setter Target="PillBorder.Background" Value="{ThemeResource SystemFillColorNeutralBackgroundBrush}" />
+                        <Setter Target="PillIcon.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+                        <Setter Target="PillText.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+                    </VisualState.Setters>
+                </VisualState>
+            </VisualStateGroup>
+        </VisualStateManager.VisualStateGroups>
+
+        <StackPanel Orientation="Horizontal" Spacing="5">
+            <FontIcon
+                x:Name="PillIcon"
+                Glyph="{x:Bind Glyph, Mode=OneWay}"
+                FontSize="12"
+                VerticalAlignment="Center" />
+            <TextBlock
+                x:Name="PillText"
+                Text="{x:Bind Label, Mode=OneWay}"
+                FontSize="12"
+                FontWeight="SemiBold"
+                VerticalAlignment="Center" />
+        </StackPanel>
+    </Border>
+</UserControl>
+

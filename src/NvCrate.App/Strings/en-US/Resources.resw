@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>NvCrate</value></data>
+  <data name="AppSubtitleAdmin" xml:space="preserve"><value>Administrator</value></data>
+  <data name="AppSubtitleReadOnly" xml:space="preserve"><value>Read-only mode</value></data>
+
+  <data name="NavOverview.Content" xml:space="preserve"><value>Overview</value></data>
+  <data name="NavHeaderNgxDlss.Content" xml:space="preserve"><value>NGX and DLSS</value></data>
+  <data name="NavComponents.Content" xml:space="preserve"><value>NGX components</value></data>
+  <data name="NavGames.Content" xml:space="preserve"><value>Game library</value></data>
+  <data name="NavOverrides.Content" xml:space="preserve"><value>DLSS overrides</value></data>
+  <data name="NavHeaderSystem.Content" xml:space="preserve"><value>System and maintenance</value></data>
+  <data name="NavCaches.Content" xml:space="preserve"><value>Shader caches</value></data>
+  <data name="NavServices.Content" xml:space="preserve"><value>Services &amp; fixes</value></data>
+  <data name="NavDriver.Content" xml:space="preserve"><value>GPU and DriverStore</value></data>
+  <data name="NavBackups.Content" xml:space="preserve"><value>Backups &amp; rollback</value></data>
+  <data name="NavComponentsBadgeTooltip" xml:space="preserve"><value>{0} actionable NGX component(s)</value></data>
+
+  <data name="ElevationBanner.Title" xml:space="preserve"><value>Administrator privileges required for updates</value></data>
+  <data name="ElevationBannerMessageFormat" xml:space="preserve"><value>You can inspect every NGX folder and check NVIDIA OTA servers right now. Restart as administrator to apply updates or restore backups in {0}.</value></data>
+  <data name="ElevationRestartButton.Content" xml:space="preserve"><value>Restart as administrator</value></data>
+
+  <data name="OverviewSubheader.Text" xml:space="preserve"><value>Manage NVIDIA NGX updates, per-game DLSS libraries, shader caches, and driver binaries from one place.</value></data>
+  <data name="BtnCheckUpdates.Text" xml:space="preserve"><value>Check NGX updates</value></data>
+  <data name="BtnSyncRecommended.Text" xml:space="preserve"><value>Sync recommended</value></data>
+  <data name="BtnCancelSync.Content" xml:space="preserve"><value>Cancel</value></data>
+  <data name="BtnInspectComponent.Content" xml:space="preserve"><value>Inspect</value></data>
+
+  <data name="MetricFoldersLabel" xml:space="preserve"><value>NGX folders</value></data>
+  <data name="MetricPendingLabel" xml:space="preserve"><value>Updates &amp; repairs</value></data>
+  <data name="MetricOtaLabel" xml:space="preserve"><value>Active OTA channel</value></data>
+
+  <data name="OverviewQueueHeader.Text" xml:space="preserve"><value>Actionable NGX components</value></data>
+  <data name="OverviewQueueEmptyTitle" xml:space="preserve"><value>All core NGX folders are up to date</value></data>
+  <data name="OverviewQueueEmptySubtitle" xml:space="preserve"><value>Your DLSS, Streamline, RTX Video, and configuration folders match the latest NVIDIA OTA release.</value></data>
+  <data name="OverviewNotCheckedTitle" xml:space="preserve"><value>Ready to check NVIDIA OTA servers</value></data>
+  <data name="OverviewNotCheckedSubtitle" xml:space="preserve"><value>Click Check NGX updates to compare your local NGX models folder against NVIDIA's live OTA catalog.</value></data>
+
+  <data name="ComponentsHeader.Text" xml:space="preserve"><value>NGX components</value></data>
+  <data name="ComponentsSearchBox.PlaceholderText" xml:space="preserve"><value>Filter by folder name, version, or file...</value></data>
+  <data name="BtnSyncSelected.Text" xml:space="preserve"><value>Sync selected</value></data>
+  <data name="BtnSelectActionable.Content" xml:space="preserve"><value>Select recommended</value></data>
+  <data name="BtnClearSelection.Content" xml:space="preserve"><value>Clear selection</value></data>
+  <data name="BtnOpenComponentFolder.Content" xml:space="preserve"><value>Open folder</value></data>
+
+  <data name="FilterAll" xml:space="preserve"><value>All categories</value></data>
+  <data name="FilterActionable" xml:space="preserve"><value>Needs action</value></data>
+  <data name="FilterUpToDate" xml:space="preserve"><value>Up to date</value></data>
+  <data name="FilterOptional" xml:space="preserve"><value>Optional suites</value></data>
+
+  <data name="CategoryCoreDlss" xml:space="preserve"><value>DLSS core</value></data>
+  <data name="CategoryStreamline" xml:space="preserve"><value>Streamline SDK</value></data>
+  <data name="CategoryStreamlineOverride" xml:space="preserve"><value>Streamline override</value></data>
+  <data name="CategoryRtxVideo" xml:space="preserve"><value>RTX Video</value></data>
+  <data name="CategoryConfiguration" xml:space="preserve"><value>Configuration</value></data>
+  <data name="CategoryBroadcast" xml:space="preserve"><value>NVIDIA Broadcast</value></data>
+  <data name="CategoryProjectRise" xml:space="preserve"><value>Project RISE</value></data>
+  <data name="CategoryOther" xml:space="preserve"><value>Other</value></data>
+
+  <data name="ModelName_dlss" xml:space="preserve"><value>DLSS Super Resolution</value></data>
+  <data name="ModelName_dlssd" xml:space="preserve"><value>DLSS Ray Reconstruction</value></data>
+  <data name="ModelName_dlssg" xml:space="preserve"><value>DLSS Frame Generation</value></data>
+  <data name="ModelName_dlss_override" xml:space="preserve"><value>DLSS override bundle</value></data>
+  <data name="ModelName_dlisp" xml:space="preserve"><value>DLSS Image Scaling</value></data>
+  <data name="ModelName_vsr" xml:space="preserve"><value>RTX Video Super Resolution</value></data>
+  <data name="ModelName_truehdr" xml:space="preserve"><value>RTX Video HDR</value></data>
+  <data name="ModelName_config" xml:space="preserve"><value>NGX configuration</value></data>
+  <data name="ModelName_sl_sdk_0" xml:space="preserve"><value>Streamline SDK</value></data>
+  <data name="ModelName_sl_sdk_override_0" xml:space="preserve"><value>Streamline override SDK</value></data>
+
+  <data name="StatusUpToDate" xml:space="preserve"><value>Up to date</value></data>
+  <data name="StatusUpdateAvailable" xml:space="preserve"><value>Update available</value></data>
+  <data name="StatusMissingLocally" xml:space="preserve"><value>Missing locally</value></data>
+  <data name="StatusCorruptOrEmpty" xml:space="preserve"><value>Empty / needs repair</value></data>
+  <data name="StatusIncomplete" xml:space="preserve"><value>Incomplete children</value></data>
+  <data name="StatusLocalOnly" xml:space="preserve"><value>Local only</value></data>
+  <data name="StatusDriverIncompatible" xml:space="preserve"><value>Newer driver required</value></data>
+
+  <data name="DetailNoSelection.Text" xml:space="preserve"><value>Select an NGX component to inspect local versions, PE metadata, server mappings, and pending payloads.</value></data>
+  <data name="DetailLocalVersionLabel.Text" xml:space="preserve"><value>Local latest</value></data>
+  <data name="DetailRemoteVersionLabel.Text" xml:space="preserve"><value>NVIDIA OTA latest</value></data>
+  <data name="DetailMinDriverLabel.Text" xml:space="preserve"><value>Minimum driver</value></data>
+  <data name="DetailDiskUsageLabel.Text" xml:space="preserve"><value>Local disk usage</value></data>
+  <data name="DetailPendingPayloadsHeader.Text" xml:space="preserve"><value>Pending OTA payloads</value></data>
+  <data name="DetailLocalFilesHeader.Text" xml:space="preserve"><value>Installed files on disk</value></data>
+  <data name="DetailParentPackageNote" xml:space="preserve"><value>Unpacked automatically when syncing {0}.</value></data>
+  <data name="DetailNotInstalled" xml:space="preserve"><value>Not installed</value></data>
+  <data name="DetailAnyDriver" xml:space="preserve"><value>Any driver</value></data>
+  <data name="DetailNoPendingPayloads.Text" xml:space="preserve"><value>No pending downloads for this component.</value></data>
+  <data name="DetailNoLocalFiles.Text" xml:space="preserve"><value>This folder does not exist locally yet.</value></data>
+  <data name="LocalFileMetaFormat" xml:space="preserve"><value>v{0} • PE {1} • {2}</value></data>
+
+  <data name="DriverHeader.Text" xml:space="preserve"><value>GPU &amp; DriverStore inspector</value></data>
+  <data name="DriverSubheader.Text" xml:space="preserve"><value>Inspect active GPU hardware details, Resizable BAR, PCIe link state, runtime APIs, and signed NGX binaries inside your DriverStore.</value></data>
+  <data name="BtnOpenDriverStore.Text" xml:space="preserve"><value>Open DriverStore folder</value></data>
+  <data name="BtnVerifySignatures.Text" xml:space="preserve"><value>Verify digital signatures</value></data>
+  <data name="DriverStorePathLabel" xml:space="preserve"><value>Active driver repository</value></data>
+  <data name="DriverArchLabel" xml:space="preserve"><value>GPU architecture</value></data>
+  <data name="DriverArchPrimaryFormat" xml:space="preserve"><value>{0} (driver {1})</value></data>
+  <data name="DriverFilesHeader.Text" xml:space="preserve"><value>Driver NGX binaries</value></data>
+  <data name="DriverFileMetaFormat" xml:space="preserve"><value>{0} • {1} • {2}</value></data>
+
+  <data name="BackupsHeader.Text" xml:space="preserve"><value>Backups &amp; rollback</value></data>
+  <data name="BackupsSubheader.Text" xml:space="preserve"><value>Every sync automatically snapshots replaced files and nvngx_config.txt so you can roll back cleanly at any time.</value></data>
+  <data name="BtnRefreshBackups.Text" xml:space="preserve"><value>Refresh</value></data>
+  <data name="BtnOpenBackupsFolder.Text" xml:space="preserve"><value>Open backups folder</value></data>
+  <data name="BtnRestoreBackup.Content" xml:space="preserve"><value>Restore</value></data>
+  <data name="BtnDeleteBackup.Content" xml:space="preserve"><value>Delete</value></data>
+  <data name="BackupsEmptyTitle" xml:space="preserve"><value>No backup snapshots yet</value></data>
+  <data name="BackupsEmptySubtitle" xml:space="preserve"><value>A snapshot will be created automatically before your first NGX sync.</value></data>
+  <data name="BackupPreviewMoreFormat" xml:space="preserve"><value>{0} (+{1} more)</value></data>
+  <data name="BackupDetailLineFormat" xml:space="preserve"><value>{0} - {1}</value></data>
+
+  <data name="SettingsHeader.Text" xml:space="preserve"><value>Settings</value></data>
+  <data name="SettingsGeneralSection.Text" xml:space="preserve"><value>NGX paths &amp; OTA source</value></data>
+  <data name="SettingsBehaviorSection.Text" xml:space="preserve"><value>Sync behavior &amp; verification</value></data>
+  <data name="SettingsAppearanceSection.Text" xml:space="preserve"><value>Appearance</value></data>
+  <data name="SettingsAboutSection.Text" xml:space="preserve"><value>About</value></data>
+
+  <data name="SettingNgxPathCard.Header" xml:space="preserve"><value>NGX root directory</value></data>
+  <data name="SettingNgxPathCard.Description" xml:space="preserve"><value>Location of NVIDIA's NGX folder containing the models subfolder.</value></data>
+  <data name="BtnResetNgxPath.Content" xml:space="preserve"><value>Reset</value></data>
+  <data name="SettingNamespaceCard.Header" xml:space="preserve"><value>NVIDIA OTA namespace</value></data>
+  <data name="SettingNamespaceCard.Description" xml:space="preserve"><value>Automatically selects NVIDIA's newest production S3 namespace, or lets you pin a specific one.</value></data>
+  <data name="NamespaceAutoOption" xml:space="preserve"><value>Auto (newest production)</value></data>
+  <data name="NamespaceProductionOptionFormat" xml:space="preserve"><value>Production channel ({0} models, {1})</value></data>
+  <data name="NamespaceArchiveOptionFormat" xml:space="preserve"><value>Archive channel #{0} ({1} models, {2})</value></data>
+  <data name="SettingAutoBackupCard.Header" xml:space="preserve"><value>Automatic pre-sync backup</value></data>
+  <data name="SettingAutoBackupCard.Description" xml:space="preserve"><value>Snapshot modified files and nvngx_config.txt before writing to ProgramData.</value></data>
+  <data name="SettingLegacyAppsCard.Header" xml:space="preserve"><value>Include all legacy game AppIDs</value></data>
+  <data name="SettingLegacyAppsCard.Description" xml:space="preserve"><value>When off, updates universal DLSS/Streamline models plus any game-specific AppIDs already present locally.</value></data>
+  <data name="SettingVerifySigCard.Header" xml:space="preserve"><value>Verify Authenticode signatures on scan</value></data>
+  <data name="SettingVerifySigCard.Description" xml:space="preserve"><value>Run Windows WinVerifyTrust signature validation on every scanned .bin and .dll file.</value></data>
+  <data name="SettingThemeCard.Header" xml:space="preserve"><value>Application theme</value></data>
+  <data name="SettingThemeCard.Description" xml:space="preserve"><value>Choose which color theme to use.</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Use system setting</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="SettingAboutExpander.Header" xml:space="preserve"><value>NvCrate</value></data>
+  <data name="SettingAboutExpander.Description" xml:space="preserve"><value>Windows utility for NVIDIA NGX updates, per-game DLSS libraries, shader caches, and driver inspection.</value></data>
+  <data name="SettingAboutUpdatesCard.Header" xml:space="preserve"><value>App updates</value></data>
+  <data name="BtnCheckAppUpdates.Content" xml:space="preserve"><value>Check for app updates</value></data>
+  <data name="BtnInstallAppUpdate" xml:space="preserve"><value>Install &amp; restart</value></data>
+  <data name="SettingAboutUpdateStartupCard.Header" xml:space="preserve"><value>Check for app updates at startup</value></data>
+  <data name="SettingAboutUpdateStartupCard.Description" xml:space="preserve"><value>Check GitHub stable releases automatically when NvCrate opens.</value></data>
+  <data name="SettingAboutUpdateIntervalCard.Header" xml:space="preserve"><value>Automatic check interval</value></data>
+  <data name="SettingAboutUpdateIntervalCard.Description" xml:space="preserve"><value>How often NvCrate checks GitHub stable releases in the background while running.</value></data>
+  <data name="AppUpdateIntervalManual" xml:space="preserve"><value>Manual only</value></data>
+  <data name="AppUpdateIntervalHourly" xml:space="preserve"><value>Every hour</value></data>
+  <data name="AppUpdateInterval12Hours" xml:space="preserve"><value>Every 12 hours</value></data>
+  <data name="AppUpdateIntervalDaily" xml:space="preserve"><value>Every day</value></data>
+  <data name="AppUpdateIntervalWeekly" xml:space="preserve"><value>Every week</value></data>
+  <data name="AppUpdateStatusCurrentFormat" xml:space="preserve"><value>Current version {0} (GitHub stable releases).</value></data>
+  <data name="AppUpdateStatusLastCheckedFormat" xml:space="preserve"><value>Last checked {0}.</value></data>
+  <data name="AppUpdateStatusChecking" xml:space="preserve"><value>Checking GitHub stable releases...</value></data>
+  <data name="AppUpdateStatusUpToDateFormat" xml:space="preserve"><value>NvCrate is up to date ({0}).</value></data>
+  <data name="AppUpdateStatusNoRelease" xml:space="preserve"><value>No published stable release found on GitHub yet.</value></data>
+  <data name="AppUpdateStatusAvailableFormat" xml:space="preserve"><value>Update available: {0} (stable release).</value></data>
+  <data name="AppUpdateStatusCheckErrorFormat" xml:space="preserve"><value>Could not check for app updates: {0}</value></data>
+  <data name="AppUpdateStatusInstallErrorFormat" xml:space="preserve"><value>App update failed: {0}</value></data>
+  <data name="AppUpdateBannerTitleFormat" xml:space="preserve"><value>NvCrate {0} is available</value></data>
+  <data name="AppUpdateBannerMessageFormat" xml:space="preserve"><value>Upgrade from {0} to {1} ({2}). Files are verified with SHA-256 before replacing and restarting.</value></data>
+  <data name="AppUpdateConfirmTitleFormat" xml:space="preserve"><value>Update NvCrate to {0}?</value></data>
+  <data name="AppUpdateConfirmBodyFormat" xml:space="preserve"><value>Download and install NvCrate {1} ({2}) over {0}? NvCrate will verify the SHA-256 checksum, close automatically, replace the app files, and restart. Your settings and NGX backups will be preserved.</value></data>
+  <data name="AppUpdateConfirmAdminBodyFormat" xml:space="preserve"><value>Download and install NvCrate {1} ({2}) over {0}? Because the install folder requires administrator access, Windows will prompt for permission before replacing files and restarting NvCrate. Your settings and NGX backups will be preserved.</value></data>
+  <data name="AppUpdateStageDownloadingFormat" xml:space="preserve"><value>Downloading NvCrate {0}...</value></data>
+  <data name="AppUpdateStageVerifying" xml:space="preserve"><value>Verifying SHA-256 checksum...</value></data>
+  <data name="AppUpdateStageExtracting" xml:space="preserve"><value>Extracting verified release files...</value></data>
+  <data name="AppUpdateStageRestarting" xml:space="preserve"><value>Applying update and restarting NvCrate...</value></data>
+  <data name="SettingAboutRuntimeCard.Header" xml:space="preserve"><value>.NET runtime</value></data>
+  <data name="SettingAboutEndpointCard.Header" xml:space="preserve"><value>OTA endpoint</value></data>
+  <data name="SettingAboutBackupsCard.Header" xml:space="preserve"><value>Backup directory</value></data>
+  <data name="SettingAboutSourceCard.Header" xml:space="preserve"><value>Source code &amp; feedback</value></data>
+  <data name="LinkGitHubRepo.Content" xml:space="preserve"><value>GitHub repository</value></data>
+  <data name="LinkReportIssue.Content" xml:space="preserve"><value>Report an issue</value></data>
+  <data name="SettingAboutLicenseCard.Header" xml:space="preserve"><value>License</value></data>
+  <data name="LinkLicense.Content" xml:space="preserve"><value>GNU GPL v3.0 or later</value></data>
+  <data name="SettingAboutThirdPartyCard.Header" xml:space="preserve"><value>Third-party notices</value></data>
+  <data name="SettingAboutThirdPartyCard.Description" xml:space="preserve"><value>Open-source libraries and runtime components bundled with NvCrate.</value></data>
+  <data name="BtnViewThirdPartyNotices.Content" xml:space="preserve"><value>View notices</value></data>
+  <data name="LinkThirdPartyGitHub.Content" xml:space="preserve"><value>Open on GitHub</value></data>
+  <data name="DialogThirdPartyTitle" xml:space="preserve"><value>Third-party notices</value></data>
+  <data name="DialogClose" xml:space="preserve"><value>Close</value></data>
+  <data name="ThirdPartyFileMissingMessageFormat" xml:space="preserve"><value>The bundled THIRD_PARTY_NOTICES.md file was not found in the application directory. You can view the full notices online at {0}.</value></data>
+
+  <data name="StageDownloading" xml:space="preserve"><value>Downloading &amp; verifying {0} ({1})...</value></data>
+  <data name="StageExtracting" xml:space="preserve"><value>Extracting package {0} ({1})...</value></data>
+  <data name="StageBackingUp" xml:space="preserve"><value>Creating pre-sync backup snapshot...</value></data>
+  <data name="StageInstalling" xml:space="preserve"><value>Writing verified NGX files non-destructively...</value></data>
+  <data name="BackupReasonSyncFormat" xml:space="preserve"><value>Pre-sync backup ({0} component(s))</value></data>
+
+  <data name="StatusScanningLocal" xml:space="preserve"><value>Scanning local NGX folders and querying NVIDIA OTA servers...</value></data>
+  <data name="StatusScanComplete" xml:space="preserve"><value>Scanned {0} NGX components ({1} actionable).</value></data>
+  <data name="StatusSyncSucceeded" xml:space="preserve"><value>Sync complete: updated {0} file(s) ({1} child plugin(s) unpacked). Backup ID: {2}.</value></data>
+  <data name="StatusSyncSucceededNoBackup" xml:space="preserve"><value>Sync complete: updated {0} file(s) ({1} child plugin(s) unpacked).</value></data>
+  <data name="StatusSyncFailed" xml:space="preserve"><value>Sync completed with errors: {0}</value></data>
+  <data name="StatusSyncCancelled" xml:space="preserve"><value>Sync was cancelled before applying changes.</value></data>
+  <data name="StatusOtaError" xml:space="preserve"><value>Failed to reach NVIDIA OTA server: {0}</value></data>
+  <data name="StatusOfficialUpdaterStarted" xml:space="preserve"><value>Triggered NVIDIA nvngx_update.exe (exit code {0}). Rescanning local folders...</value></data>
+  <data name="StatusOfficialUpdaterMissing" xml:space="preserve"><value>Could not locate nvngx_update.exe in your active DriverStore.</value></data>
+  <data name="StatusBackupRestored" xml:space="preserve"><value>Restored backup snapshot {0}. Local NGX folders have been rescanned.</value></data>
+  <data name="StatusBackupDeleted" xml:space="preserve"><value>Deleted backup snapshot {0}.</value></data>
+
+  <data name="DialogElevationRequiredTitle" xml:space="preserve"><value>Administrator access needed</value></data>
+  <data name="DialogElevationRequiredMessageFormat" xml:space="preserve"><value>Writing to {0} requires administrator privileges. Restart NvCrate as administrator now?</value></data>
+  <data name="DialogRestartAdminPrimary" xml:space="preserve"><value>Restart as administrator</value></data>
+  <data name="DialogCancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="DialogRestoreTitle" xml:space="preserve"><value>Restore backup snapshot?</value></data>
+  <data name="DialogRestoreMessage" xml:space="preserve"><value>Restore snapshot {0}? Any files modified during that sync will be reverted to their saved versions.</value></data>
+  <data name="DialogRestorePrimary" xml:space="preserve"><value>Restore</value></data>
+
+  <data name="TrustNotChecked" xml:space="preserve"><value>Not verified</value></data>
+  <data name="TrustValidNvidia" xml:space="preserve"><value>Signed by NVIDIA</value></data>
+  <data name="TrustValidOther" xml:space="preserve"><value>Valid signature</value></data>
+  <data name="TrustUnsigned" xml:space="preserve"><value>Unsigned</value></data>
+  <data name="TrustInvalid" xml:space="preserve"><value>Invalid signature</value></data>
+
+  <data name="ReasonMissingFolder" xml:space="preserve"><value>Missing folder</value></data>
+  <data name="ReasonNewerVersion" xml:space="preserve"><value>Newer version available</value></data>
+  <data name="ReasonMissingPayload" xml:space="preserve"><value>Missing payload</value></data>
+  <data name="ReasonMissingConfig" xml:space="preserve"><value>Missing config file</value></data>
+  <data name="ReasonEmptyConfig" xml:space="preserve"><value>0-byte config file (repair)</value></data>
+  <data name="ReasonConfigChanged" xml:space="preserve"><value>Config updated on server</value></data>
+  <data name="ReasonRepairStreamlineChildren" xml:space="preserve"><value>Repair missing/outdated Streamline plugins</value></data>
+
+  <data name="MetricGpuUnknown" xml:space="preserve"><value>No NVIDIA GPU detected</value></data>
+  <data name="MetricDriverFormat" xml:space="preserve"><value>Driver {0} • {1}</value></data>
+  <data name="MetricFoldersFormat" xml:space="preserve"><value>{0} local / {1} total</value></data>
+  <data name="MetricPendingFormat" xml:space="preserve"><value>{0} recommended ({1})</value></data>
+  <data name="MetricOtaNotFetched" xml:space="preserve"><value>Not checked yet</value></data>
+  <data name="MetricOtaSyncedFormat" xml:space="preserve"><value>NVIDIA production ({0})</value></data>
+  <data name="BackupSummaryFormat" xml:space="preserve"><value>{0} tracked file(s) • {1}</value></data>
+  <data name="Sha256Badge" xml:space="preserve"><value>SHA-256</value></data>
+  <data name="Md5Badge" xml:space="preserve"><value>MD5 ETag</value></data>
+  <data name="OptionalBadge" xml:space="preserve"><value>Optional</value></data>
+  <data name="EmptyFileWarning" xml:space="preserve"><value>0 bytes (corrupt/empty)</value></data>
+  <data name="ActionUpdate" xml:space="preserve"><value>Update</value></data>
+  <data name="ActionInstall" xml:space="preserve"><value>Install</value></data>
+  <data name="ActionRepair" xml:space="preserve"><value>Repair</value></data>
+  <data name="ActionTooltipSync" xml:space="preserve"><value>Downloads the verified NVIDIA OTA file, creates a backup first, and updates non-destructively without deleting other versions.</value></data>
+  <data name="ProfileUniversal" xml:space="preserve"><value>Universal profile</value></data>
+  <data name="ProfileOverride" xml:space="preserve"><value>Override profile</value></data>
+  <data name="ProfileGameFormat" xml:space="preserve"><value>Game profile ({0})</value></data>
+  <data name="ChangeAppUpdateDetail" xml:space="preserve"><value>{0} updates {1} → {2} ({3}); global latest stays {4}</value></data>
+  <data name="ChangeAppSameLatestDetail" xml:space="preserve"><value>{0} updates {1} → {2} ({3})</value></data>
+  <data name="ChangeMissingAppDetail" xml:space="preserve"><value>Installs {0} v{1} ({2})</value></data>
+  <data name="ChangeEmptyFileDetail" xml:space="preserve"><value>{0} is 0 B on disk (will repair to {1})</value></data>
+  <data name="ChangeSizeMismatchDetail" xml:space="preserve"><value>{0} changed on server ({1} → {2})</value></data>
+  <data name="ChangeMissingFileDetail" xml:space="preserve"><value>Missing {0} ({1})</value></data>
+  <data name="ChangeMultiPayloadSummary" xml:space="preserve"><value>{0} files/profiles to sync (incl. {1})</value></data>
+  <data name="DeltaMultiPayloads" xml:space="preserve"><value>{0} items</value></data>
+  <data name="DeltaAppSublabel" xml:space="preserve"><value>{0} • {1}</value></data>
+  <data name="DeltaFileSublabel" xml:space="preserve"><value>{0} • {1}</value></data>
+  <data name="PayloadTransitionSizeFormat" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="PayloadTransitionVersionFormat" xml:space="preserve"><value>v{0}</value></data>
+  <data name="PayloadTransitionAppFormat" xml:space="preserve"><value>{0}: {1} → {2}</value></data>
+
+  <data name="CachesHeader.Text" xml:space="preserve"><value>Shader caches</value></data>
+  <data name="CachesSubheader.Text" xml:space="preserve"><value>Inspect and safely clear NVIDIA and DirectX compiled shader caches to free space or troubleshoot post-driver stutter.</value></data>
+  <data name="BtnClearSelectedCaches.Text" xml:space="preserve"><value>Clear selected caches</value></data>
+  <data name="BtnRescanCaches.Text" xml:space="preserve"><value>Rescan</value></data>
+  <data name="BtnSelectAllCaches.Content" xml:space="preserve"><value>Select all</value></data>
+  <data name="BtnClearCacheSelection.Content" xml:space="preserve"><value>Deselect all</value></data>
+  <data name="BtnOpenCacheFolder.Content" xml:space="preserve"><value>Open folder</value></data>
+  <data name="BadgeAdminRequired.Text" xml:space="preserve"><value>Admin</value></data>
+  <data name="CacheMetricTotalSize" xml:space="preserve"><value>Total cache size</value></data>
+  <data name="CacheMetricTotalFiles" xml:space="preserve"><value>Cached files</value></data>
+  <data name="CacheMetricSelectedSize" xml:space="preserve"><value>Selected to clear</value></data>
+  <data name="CacheFileCountFormat" xml:space="preserve"><value>{0} file(s)</value></data>
+  <data name="CacheFolderNotFound" xml:space="preserve"><value>Folder not present</value></data>
+  <data name="CacheNvidiaDxTitle" xml:space="preserve"><value>NVIDIA DXCache</value></data>
+  <data name="CacheNvidiaDxDesc" xml:space="preserve"><value>DirectX 11 and DirectX 12 shaders compiled by the NVIDIA driver.</value></data>
+  <data name="CacheNvidiaGlTitle" xml:space="preserve"><value>NVIDIA GLCache</value></data>
+  <data name="CacheNvidiaGlDesc" xml:space="preserve"><value>OpenGL and Vulkan pipeline caches stored per user.</value></data>
+  <data name="CacheNvidiaPerDriverTitle" xml:space="preserve"><value>NVIDIA PerDriverVersion DXCache</value></data>
+  <data name="CacheNvidiaPerDriverDesc" xml:space="preserve"><value>Per-driver DirectX shader cache stored under AppData\LocalLow.</value></data>
+  <data name="CacheNvidiaComputeTitle" xml:space="preserve"><value>NVIDIA ComputeCache</value></data>
+  <data name="CacheNvidiaComputeDesc" xml:space="preserve"><value>CUDA and GPU compute kernel cache.</value></data>
+  <data name="CacheWindowsD3dTitle" xml:space="preserve"><value>Windows DirectX shader cache</value></data>
+  <data name="CacheWindowsD3dDesc" xml:space="preserve"><value>Windows D3DSCache compiled shader entries.</value></data>
+  <data name="CacheNvidiaLegacyTitle" xml:space="preserve"><value>NVIDIA ProgramData NV_Cache</value></data>
+  <data name="CacheNvidiaLegacyDesc" xml:space="preserve"><value>Legacy system-wide shader cache folder under ProgramData.</value></data>
+  <data name="CacheClearConfirmTitle" xml:space="preserve"><value>Clear selected shader caches?</value></data>
+  <data name="CacheClearConfirmMessageFormat" xml:space="preserve"><value>Delete {1} cached file(s) ({2}) across {0} selected cache folder(s)? Files currently in use by running apps will be skipped safely. Games will rebuild needed shaders on next launch.</value></data>
+  <data name="CacheClearConfirmAction" xml:space="preserve"><value>Clear caches</value></data>
+  <data name="CacheClearSuccessFormat" xml:space="preserve"><value>Cleared {0} cached file(s) ({1} freed).</value></data>
+  <data name="CacheClearSuccessWithSkippedFormat" xml:space="preserve"><value>Cleared {0} cached file(s) ({1} freed). {2} file(s) in use were skipped.</value></data>
+  <data name="CachesTipBanner.Title" xml:space="preserve"><value>Safe to clear</value></data>
+  <data name="CachesTipBanner.Message" xml:space="preserve"><value>Clearing shader caches does not remove game saves or driver settings. Expect brief shader compilation on the first launch of a game after cleaning.</value></data>
+
+  <data name="OverridesHeader.Text" xml:space="preserve"><value>DLSS HUD &amp; overrides</value></data>
+  <data name="OverridesSubheader.Text" xml:space="preserve"><value>Toggle NVIDIA's built-in on-screen DLSS verification overlay and manage global driver DLSS model and preset overrides.</value></data>
+  <data name="OverridesHudSectionHeader.Text" xml:space="preserve"><value>On-screen verification overlay</value></data>
+  <data name="SettingDlssIndicatorCard.Header" xml:space="preserve"><value>Show in-game DLSS HUD indicator</value></data>
+  <data name="SettingDlssIndicatorCard.Description" xml:space="preserve"><value>Displays the active DLSS DLL version, preset letter, render resolution, and frame generation status in the bottom-left corner of games (requires administrator).</value></data>
+  <data name="IndicatorStatusOn" xml:space="preserve"><value>Enabled</value></data>
+  <data name="IndicatorStatusOff" xml:space="preserve"><value>Off</value></data>
+  <data name="IndicatorStatusCustomFormat" xml:space="preserve"><value>Custom ({0})</value></data>
+  <data name="IndicatorEnabledBanner" xml:space="preserve"><value>In-game DLSS HUD indicator enabled. Launch a DLSS-supported game to see the overlay.</value></data>
+  <data name="IndicatorDisabledBanner" xml:space="preserve"><value>In-game DLSS HUD indicator disabled.</value></data>
+  <data name="OverridesDrsSectionHeader.Text" xml:space="preserve"><value>Global driver DLSS overrides</value></data>
+  <data name="OverridesDrsUnavailableBanner.Title" xml:space="preserve"><value>Driver settings unavailable</value></data>
+  <data name="SettingSrOverrideCard.Header" xml:space="preserve"><value>Use latest DLSS Super Resolution model</value></data>
+  <data name="SettingSrOverrideCard.Description" xml:space="preserve"><value>Lets supported games automatically load the newest NVIDIA NGX Super Resolution model installed on your system.</value></data>
+  <data name="SettingSrPresetCard.Header" xml:space="preserve"><value>DLSS Super Resolution render preset</value></data>
+  <data name="SettingSrPresetCard.Description" xml:space="preserve"><value>Overrides which DLSS Super Resolution neural model preset games use globally, or leaves selection to each game.</value></data>
+  <data name="SettingRrOverrideCard.Header" xml:space="preserve"><value>Use latest DLSS Ray Reconstruction model</value></data>
+  <data name="SettingRrOverrideCard.Description" xml:space="preserve"><value>Lets supported games automatically load the newest NVIDIA NGX Ray Reconstruction model installed on your system.</value></data>
+  <data name="SettingRrPresetCard.Header" xml:space="preserve"><value>DLSS Ray Reconstruction render preset</value></data>
+  <data name="SettingRrPresetCard.Description" xml:space="preserve"><value>Overrides the Ray Reconstruction preset globally, or leaves selection to each game.</value></data>
+  <data name="SettingFgOverrideCard.Header" xml:space="preserve"><value>Use latest DLSS Frame Generation model</value></data>
+  <data name="SettingFgOverrideCard.Description" xml:space="preserve"><value>Lets supported games automatically load the newest NVIDIA NGX Frame Generation model installed on your system.</value></data>
+  <data name="PresetDefault" xml:space="preserve"><value>Application default</value></data>
+  <data name="PresetLatest" xml:space="preserve"><value>Recommended (latest driver model)</value></data>
+  <data name="PresetM" xml:space="preserve"><value>Preset M: 2nd-gen Transformer (Performance)</value></data>
+  <data name="PresetL" xml:space="preserve"><value>Preset L: 2nd-gen Transformer (Ultra Perf)</value></data>
+  <data name="PresetK" xml:space="preserve"><value>Preset K: 1st-gen Transformer (Quality / DLAA)</value></data>
+  <data name="PresetJ" xml:space="preserve"><value>Preset J: 1st-gen Transformer (early)</value></data>
+  <data name="PresetF" xml:space="preserve"><value>Preset F: CNN (DLAA / Ultra Perf)</value></data>
+  <data name="PresetE" xml:space="preserve"><value>Preset E: CNN (latest)</value></data>
+  <data name="PresetD" xml:space="preserve"><value>Preset D: CNN (high stability)</value></data>
+  <data name="PresetC" xml:space="preserve"><value>Preset C: CNN (fast motion)</value></data>
+  <data name="PresetRrE" xml:space="preserve"><value>Preset E: Transformer (latest)</value></data>
+  <data name="PresetRrD" xml:space="preserve"><value>Preset D: Transformer</value></data>
+  <data name="BtnApplyOverrides.Text" xml:space="preserve"><value>Apply overrides</value></data>
+  <data name="BtnResetOverrides.Text" xml:space="preserve"><value>Reset to driver defaults</value></data>
+  <data name="BtnReloadOverrides.Text" xml:space="preserve"><value>Reload</value></data>
+  <data name="OverridesSavedBanner" xml:space="preserve"><value>Saved global NVIDIA DRS DLSS overrides.</value></data>
+  <data name="OverridesResetConfirmTitle" xml:space="preserve"><value>Reset global DLSS overrides?</value></data>
+  <data name="OverridesResetConfirmMessage" xml:space="preserve"><value>Restore all global DLSS model and preset override settings in the NVIDIA driver base profile to driver defaults?</value></data>
+  <data name="OverridesResetConfirmAction" xml:space="preserve"><value>Reset defaults</value></data>
+  <data name="OverridesResetBanner" xml:space="preserve"><value>Restored global DLSS overrides to driver defaults.</value></data>
+
+  <data name="GamesHeader.Text" xml:space="preserve"><value>Game library</value></data>
+  <data name="GamesSubheader.Text" xml:space="preserve"><value>Scan Steam, Epic Games, GOG, and custom folders for DLSS and Streamline DLLs, and swap or restore versions safely.</value></data>
+  <data name="GamesSearchBox.PlaceholderText" xml:space="preserve"><value>Filter games or DLL names...</value></data>
+  <data name="BtnScanGames.Text" xml:space="preserve"><value>Rescan games</value></data>
+  <data name="BtnAddGameFolder.Text" xml:space="preserve"><value>Add folder</value></data>
+  <data name="GamesCustomFoldersLabel.Text" xml:space="preserve"><value>Custom folders</value></data>
+  <data name="BtnClearCustomFolders.Content" xml:space="preserve"><value>Clear all</value></data>
+  <data name="BtnRemoveCustomFolder.ToolTipService.ToolTip" xml:space="preserve"><value>Remove folder</value></data>
+  <data name="BtnOpenGameFolder.Content" xml:space="preserve"><value>Open folder</value></data>
+  <data name="BtnSwapDll.Content" xml:space="preserve"><value>Swap DLL</value></data>
+  <data name="BtnRestoreDll.Content" xml:space="preserve"><value>Restore original</value></data>
+  <data name="BadgeAntiCheatShort.Text" xml:space="preserve"><value>Anti-cheat</value></data>
+  <data name="GameAntiCheatBanner.Title" xml:space="preserve"><value>Anti-cheat detected in this game folder</value></data>
+  <data name="GameAntiCheatBanner.Message" xml:space="preserve"><value>Swapping DLLs manually in multiplayer games with kernel anti-cheat can trigger integrity errors. Prefer NVIDIA driver overrides instead.</value></data>
+  <data name="GameStoreCustom" xml:space="preserve"><value>Custom folder</value></data>
+  <data name="GameDllCountFormat" xml:space="preserve"><value>{0} DLL(s)</value></data>
+  <data name="GameDllBackupCaptionFormat" xml:space="preserve"><value>Original backed up ({0})</value></data>
+  <data name="GamesSummaryFormat" xml:space="preserve"><value>{0} game(s) • {1} local DLL candidate(s)</value></data>
+  <data name="GamesEmptyTitle" xml:space="preserve"><value>No DLSS or Streamline games found</value></data>
+  <data name="GamesEmptySubtitle" xml:space="preserve"><value>Click Add folder to scan a custom game directory, or check that Steam, Epic Games, or GOG titles are installed.</value></data>
+  <data name="VersionUnknown" xml:space="preserve"><value>Unknown version</value></data>
+  <data name="GameSwapAntiCheatWarning" xml:space="preserve"><value>Warning: this game folder contains anti-cheat files. Replacing DLLs may cause anti-cheat errors in online play.</value></data>
+  <data name="GameSwapConfirmTitle" xml:space="preserve"><value>Swap game DLL?</value></data>
+  <data name="GameSwapConfirmMessageFormat" xml:space="preserve"><value>Replace {0} in {1} ({2} → {3})? NvCrate will save a .nvcrate.bak backup of the original file first so you can restore it anytime.</value></data>
+  <data name="GameSwapConfirmAction" xml:space="preserve"><value>Swap DLL</value></data>
+  <data name="GameSwapSuccessFormat" xml:space="preserve"><value>Updated {0} to {1} in {2} (original backed up).</value></data>
+  <data name="GameRestoreSuccessFormat" xml:space="preserve"><value>Restored original {0} in {1}.</value></data>
+
+  <data name="DriverVramLabel" xml:space="preserve"><value>Video memory &amp; ReBAR</value></data>
+  <data name="DriverPcieLabel" xml:space="preserve"><value>PCIe bus link</value></data>
+  <data name="DriverFirmwareLabel" xml:space="preserve"><value>Driver &amp; VBIOS</value></data>
+  <data name="DriverRuntimeApisLabel" xml:space="preserve"><value>Runtime loaders</value></data>
+  <data name="DriverRebarEnabled" xml:space="preserve"><value>Resizable BAR: enabled</value></data>
+  <data name="DriverRebarDisabled" xml:space="preserve"><value>Resizable BAR: disabled</value></data>
+  <data name="DriverRebarUnknown" xml:space="preserve"><value>Resizable BAR: unknown</value></data>
+  <data name="DriverVbiosDateFormat" xml:space="preserve"><value>VBIOS {0} • {1}</value></data>
+  <data name="DriverCudaFormat" xml:space="preserve"><value>CUDA {0}</value></data>
+  <data name="DriverVulkanFormat" xml:space="preserve"><value>Vulkan {0}</value></data>
+
+  <data name="OverviewToolsHeader.Text" xml:space="preserve"><value>Tools</value></data>
+  <data name="OverviewToolGamesTitle.Text" xml:space="preserve"><value>Game library</value></data>
+  <data name="OverviewToolGamesDesc.Text" xml:space="preserve"><value>Scan installed games and swap or restore DLSS and Streamline DLLs.</value></data>
+  <data name="OverviewToolOverridesTitle.Text" xml:space="preserve"><value>DLSS HUD &amp; overrides</value></data>
+  <data name="OverviewToolOverridesDesc.Text" xml:space="preserve"><value>Toggle the on-screen DLSS overlay and global driver render presets.</value></data>
+  <data name="OverviewToolCachesTitle.Text" xml:space="preserve"><value>Shader caches</value></data>
+  <data name="OverviewToolCachesDesc.Text" xml:space="preserve"><value>Inspect and safely clear DXCache, GLCache, ComputeCache, and D3DSCache.</value></data>
+  <data name="OverviewToolServicesTitle.Text" xml:space="preserve"><value>Services &amp; fixes</value></data>
+  <data name="OverviewToolServicesDesc.Text" xml:space="preserve"><value>Manage NVIDIA telemetry tasks, background services, MPO toggle, and log cleanup.</value></data>
+  <data name="OverviewHeroTitle.Text" xml:space="preserve"><value>NvCrate</value></data>
+  <data name="BtnMoreActions.Content" xml:space="preserve"><value>More</value></data>
+  <data name="MenuRunOfficialUpdater.Text" xml:space="preserve"><value>Run nvngx_update.exe</value></data>
+  <data name="MenuOpenNgxFolder.Text" xml:space="preserve"><value>Open NGX folder</value></data>
+  <data name="OverviewHardwareFormat" xml:space="preserve"><value>{0} VRAM • {1}</value></data>
+  <data name="OverviewHardwareVramOnlyFormat" xml:space="preserve"><value>{0} VRAM</value></data>
+  <data name="OverviewToolComponentsTitle.Text" xml:space="preserve"><value>NGX components</value></data>
+  <data name="OverviewToolComponentsDesc.Text" xml:space="preserve"><value>Audit, repair, and update local DLSS, Streamline, and RTX Video folders.</value></data>
+  <data name="OverviewToolDriverTitle.Text" xml:space="preserve"><value>GPU &amp; DriverStore</value></data>
+  <data name="OverviewToolDriverDesc.Text" xml:space="preserve"><value>Inspect GPU specs, Resizable BAR, PCIe link, and signed driver binaries.</value></data>
+
+  <data name="ServicesHeader.Text" xml:space="preserve"><value>Services &amp; fixes</value></data>
+  <data name="ServicesSubheader.Text" xml:space="preserve"><value>Toggle NVIDIA telemetry scheduled tasks, inspect or restart background services, and apply reversible Windows display fixes.</value></data>
+  <data name="BtnDisableTelemetryTasks.Text" xml:space="preserve"><value>Disable telemetry tasks</value></data>
+  <data name="BtnRestoreTelemetryTasks.Text" xml:space="preserve"><value>Restore telemetry defaults</value></data>
+  <data name="BtnRefreshServices.Text" xml:space="preserve"><value>Refresh</value></data>
+  <data name="ServicesTasksHeader.Text" xml:space="preserve"><value>Telemetry &amp; scheduled tasks</value></data>
+  <data name="ServicesNoTasksTitle" xml:space="preserve"><value>No NVIDIA scheduled tasks detected</value></data>
+  <data name="ServicesNoTasksSubtitle" xml:space="preserve"><value>No NVIDIA telemetry or profile updater tasks were found on this Windows installation.</value></data>
+  <data name="ArchUnknown" xml:space="preserve"><value>NVIDIA RTX</value></data>
+  <data name="TaskCategoryTelemetry" xml:space="preserve"><value>Telemetry</value></data>
+  <data name="TaskCategoryProfileUpdater" xml:space="preserve"><value>Profile updater</value></data>
+  <data name="TaskCategoryUpdater" xml:space="preserve"><value>Updater</value></data>
+  <data name="TaskCategoryBackground" xml:space="preserve"><value>Background helper</value></data>
+  <data name="TaskTitleCrashReporter" xml:space="preserve"><value>NVIDIA crash reporter</value></data>
+  <data name="TaskTitleCrashReporterIndexedFormat" xml:space="preserve"><value>NVIDIA crash reporter (#{0})</value></data>
+  <data name="TaskDescCrashReporter" xml:space="preserve"><value>Uploads driver and NVIDIA App crash reports to NVIDIA servers. Safe to disable.</value></data>
+  <data name="TaskTitleCrashReporterLogon" xml:space="preserve"><value>NVIDIA crash reporter (at sign-in)</value></data>
+  <data name="TaskDescCrashReporterLogon" xml:space="preserve"><value>Runs NVIDIA's crash reporting uploader when you sign in to Windows. Safe to disable.</value></data>
+  <data name="TaskTitleTelemetryMonitor" xml:space="preserve"><value>NVIDIA telemetry monitor</value></data>
+  <data name="TaskDescTelemetryMonitor" xml:space="preserve"><value>Collects system usage and diagnostic telemetry for NVIDIA. Safe to disable.</value></data>
+  <data name="TaskTitleProfileUpdaterLogon" xml:space="preserve"><value>NVIDIA game profile updater (at sign-in)</value></data>
+  <data name="TaskDescProfileUpdaterLogon" xml:space="preserve"><value>Downloads updated per-game driver settings when Windows starts.</value></data>
+  <data name="TaskTitleProfileUpdaterDaily" xml:space="preserve"><value>NVIDIA game profile updater (daily)</value></data>
+  <data name="TaskDescProfileUpdaterDaily" xml:space="preserve"><value>Checks daily in the background for updated per-game driver profiles.</value></data>
+  <data name="TaskTitleDriverUpdateCheckDaily" xml:space="preserve"><value>NVIDIA driver update check (daily)</value></data>
+  <data name="TaskDescDriverUpdateCheckDaily" xml:space="preserve"><value>Checks daily in the background for newer GeForce display drivers.</value></data>
+  <data name="TaskTitleAppSelfUpdate" xml:space="preserve"><value>NVIDIA App self-update</value></data>
+  <data name="TaskDescAppSelfUpdate" xml:space="preserve"><value>Automatically checks for and installs updates to NVIDIA App in the background.</value></data>
+  <data name="TaskTitleNodeLauncher" xml:space="preserve"><value>NVIDIA App background launcher</value></data>
+  <data name="TaskDescNodeLauncher" xml:space="preserve"><value>Starts the NVIDIA App background runtime used by the in-game overlay and ShadowPlay.</value></data>
+  <data name="TaskTitleBatteryBoostCheck" xml:space="preserve"><value>NVIDIA Battery Boost check (at sign-in)</value></data>
+  <data name="TaskDescBatteryBoostCheck" xml:space="preserve"><value>Checks laptop Battery Boost power settings when Windows starts.</value></data>
+  <data name="TaskTitleUnknown" xml:space="preserve"><value>NVIDIA scheduled task</value></data>
+  <data name="TaskDescBackground" xml:space="preserve"><value>Optional NVIDIA scheduled background task.</value></data>
+  <data name="StateEnabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="StateDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="BtnEnable" xml:space="preserve"><value>Enable</value></data>
+  <data name="BtnDisable" xml:space="preserve"><value>Disable</value></data>
+  <data name="BtnRestart" xml:space="preserve"><value>Restart</value></data>
+  <data name="BtnRestartService.Content" xml:space="preserve"><value>Restart</value></data>
+  <data name="ServicesListHeader.Text" xml:space="preserve"><value>NVIDIA background services</value></data>
+  <data name="ServicesNoServicesTitle" xml:space="preserve"><value>No NVIDIA services detected</value></data>
+  <data name="ServicesNoServicesSubtitle" xml:space="preserve"><value>No active or installed NVIDIA Windows services were found in the registry.</value></data>
+  <data name="ServiceRoleCritical" xml:space="preserve"><value>Critical display</value></data>
+  <data name="ServiceRoleTelemetry" xml:space="preserve"><value>Telemetry</value></data>
+  <data name="ServiceRoleContainer" xml:space="preserve"><value>Container</value></data>
+  <data name="ServiceRoleOther" xml:space="preserve"><value>Optional</value></data>
+  <data name="ServiceStateRunning" xml:space="preserve"><value>Running</value></data>
+  <data name="ServiceStateStopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="ServiceStateStartPending" xml:space="preserve"><value>Starting</value></data>
+  <data name="ServiceStateStopPending" xml:space="preserve"><value>Stopping</value></data>
+  <data name="ServiceStateUnknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="ServiceStartAuto" xml:space="preserve"><value>Automatic</value></data>
+  <data name="ServiceStartManual" xml:space="preserve"><value>Manual</value></data>
+  <data name="ServiceStartDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="ServiceSummaryFormat" xml:space="preserve"><value>{0} • {1} • Startup: {2}</value></data>
+  <data name="ServicesFixesHeader.Text" xml:space="preserve"><value>Windows &amp; NVIDIA fixes</value></data>
+  <data name="SettingMpoCard.Header" xml:space="preserve"><value>Disable Multi-Plane Overlay (MPO)</value></data>
+  <data name="SettingMpoCard.Description" xml:space="preserve"><value>Reversible workaround for Chromium, hardware-acceleration flicker, or black-screen stutters on some multi-monitor setups. Restart Windows after changing.</value></data>
+  <data name="MpoStatusDefault" xml:space="preserve"><value>Default (MPO enabled)</value></data>
+  <data name="MpoStatusDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="MpoStatusCustomFormat" xml:space="preserve"><value>Custom ({0})</value></data>
+  <data name="MpoDisabledBanner" xml:space="preserve"><value>Multi-Plane Overlay disabled. Restart Windows for the change to take effect.</value></data>
+  <data name="MpoRestoredBanner" xml:space="preserve"><value>Restored default Windows Multi-Plane Overlay setting. Restart Windows to apply.</value></data>
+  <data name="ServicesLogsHeader.Text" xml:space="preserve"><value>Telemetry &amp; crash logs</value></data>
+  <data name="BtnCleanLogs.Text" xml:space="preserve"><value>Clean logs</value></data>
+  <data name="LogTelemetryProgramDataTitle" xml:space="preserve"><value>NVIDIA telemetry data (ProgramData)</value></data>
+  <data name="LogTelemetryProgramDataDesc" xml:space="preserve"><value>System-wide diagnostic payloads queued under ProgramData.</value></data>
+  <data name="LogTelemetryLocalTitle" xml:space="preserve"><value>NVIDIA telemetry data (user)</value></data>
+  <data name="LogTelemetryLocalDesc" xml:space="preserve"><value>Per-user telemetry cache stored in LocalAppData.</value></data>
+  <data name="LogCrashDumpsTitle" xml:space="preserve"><value>NVIDIA crash dumps</value></data>
+  <data name="LogCrashDumpsDesc" xml:space="preserve"><value>Leftover driver and app crash dump files under ProgramData.</value></data>
+  <data name="LogAppLogsTitle" xml:space="preserve"><value>NVIDIA App logs</value></data>
+  <data name="LogAppLogsDesc" xml:space="preserve"><value>Historical runtime and update log files created by NVIDIA App.</value></data>
+  <data name="ElevationTargetTasks" xml:space="preserve"><value>Windows Task Scheduler</value></data>
+  <data name="ElevationTargetLogs" xml:space="preserve"><value>C:\ProgramData\NVIDIA Corporation</value></data>
+  <data name="TasksNoActiveTelemetryBanner" xml:space="preserve"><value>All detected NVIDIA telemetry tasks are already disabled.</value></data>
+  <data name="TasksNoDisabledTelemetryBanner" xml:space="preserve"><value>No disabled NVIDIA telemetry tasks were found to restore.</value></data>
+  <data name="TasksTelemetryDisabledFormat" xml:space="preserve"><value>Disabled {0} NVIDIA telemetry task(s).</value></data>
+  <data name="TasksTelemetryRestoredFormat" xml:space="preserve"><value>Restored {0} NVIDIA telemetry task(s).</value></data>
+  <data name="TaskEnabledBannerFormat" xml:space="preserve"><value>Enabled scheduled task {0}.</value></data>
+  <data name="TaskDisabledBannerFormat" xml:space="preserve"><value>Disabled scheduled task {0}.</value></data>
+  <data name="ServiceRestartConfirmTitle" xml:space="preserve"><value>Restart NVIDIA service?</value></data>
+  <data name="ServiceRestartCriticalConfirmFormat" xml:space="preserve"><value>Restart {0}? Your screen may briefly flicker while the NVIDIA display container reloads.</value></data>
+  <data name="ServiceRestartConfirmFormat" xml:space="preserve"><value>Restart {0} now?</value></data>
+  <data name="ServiceRestartedBannerFormat" xml:space="preserve"><value>Restarted {0}.</value></data>
+  <data name="ServiceEnabledBannerFormat" xml:space="preserve"><value>Set {0} startup mode to automatic.</value></data>
+  <data name="ServiceDisabledBannerFormat" xml:space="preserve"><value>Disabled and stopped {0}.</value></data>
+  <data name="LogsCleanConfirmTitle" xml:space="preserve"><value>Clean NVIDIA telemetry and crash logs?</value></data>
+  <data name="LogsCleanConfirmFormat" xml:space="preserve"><value>Delete {0} log/dump file(s) ({1}) across {2} folder(s)? Files currently in use will be skipped safely.</value></data>
+  <data name="LogsCleanConfirmAction" xml:space="preserve"><value>Clean logs</value></data>
+  <data name="LogsCleanSuccessFormat" xml:space="preserve"><value>Deleted {0} log/dump file(s) ({1} freed).</value></data>
+  <data name="LogsCleanSuccessWithSkippedFormat" xml:space="preserve"><value>Deleted {0} log/dump file(s) ({1} freed). {2} file(s) in use were skipped.</value></data>
+</root>

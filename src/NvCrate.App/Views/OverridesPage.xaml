@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="NvCrate.App.Views.OverridesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:toolkit="using:CommunityToolkit.WinUI.Controls"
+    NavigationCacheMode="Required">
+
+    <ScrollViewer Padding="24,16,24,32" HorizontalScrollMode="Disabled" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Spacing="16" MaxWidth="960" HorizontalAlignment="Stretch">
+
+            <StackPanel Spacing="4">
+                <TextBlock x:Uid="OverridesHeader" Style="{StaticResource TitleTextBlockStyle}" />
+                <TextBlock
+                    x:Uid="OverridesSubheader"
+                    Style="{StaticResource BodyTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    TextWrapping="Wrap" />
+            </StackPanel>
+
+            <!-- HUD Indicator Section -->
+            <TextBlock x:Uid="OverridesHudSectionHeader" Style="{StaticResource SectionHeaderStyle}" />
+
+            <toolkit:SettingsCard x:Uid="SettingDlssIndicatorCard">
+                <toolkit:SettingsCard.HeaderIcon>
+                    <FontIcon Glyph="&#xE7B3;" />
+                </toolkit:SettingsCard.HeaderIcon>
+                <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                    <TextBlock
+                        Text="{x:Bind ViewModel.IndicatorStatusText, Mode=OneWay}"
+                        Style="{StaticResource MutedCaptionStyle}"
+                        VerticalAlignment="Center" />
+                    <ToggleSwitch
+                        x:Name="IndicatorToggle"
+                        OnContent=""
+                        OffContent=""
+                        MinWidth="0"
+                        IsOn="{x:Bind ViewModel.IsIndicatorEnabled, Mode=TwoWay}"
+                        Toggled="IndicatorToggle_Toggled" />
+                </StackPanel>
+            </toolkit:SettingsCard>
+
+            <TextBlock
+                Text="{x:Bind ViewModel.RegistryPathCaption}"
+                Style="{StaticResource MutedCaptionStyle}"
+                Margin="4,-8,0,0" />
+
+            <!-- Global Driver DRS Overrides -->
+            <TextBlock x:Uid="OverridesDrsSectionHeader" Style="{StaticResource SectionHeaderStyle}" Margin="0,8,0,0" />
+
+            <InfoBar
+                IsOpen="{x:Bind ViewModel.IsDrsAvailable, Converter={StaticResource InverseBool}, Mode=OneWay}"
+                IsClosable="False"
+                Severity="Warning"
+                x:Uid="OverridesDrsUnavailableBanner"
+                Message="{x:Bind ViewModel.DrsUnavailableMessage, Mode=OneWay}" />
+
+            <StackPanel Spacing="6" IsHitTestVisible="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                <toolkit:SettingsCard x:Uid="SettingSrOverrideCard" IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE7F4;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ToggleSwitch
+                        OnContent=""
+                        OffContent=""
+                        MinWidth="0"
+                        IsOn="{x:Bind ViewModel.SrModelOverrideEnabled, Mode=TwoWay}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard x:Uid="SettingSrPresetCard" IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE9E9;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ComboBox
+                        MinWidth="310"
+                        ItemsSource="{x:Bind ViewModel.SrPresetOptions}"
+                        DisplayMemberPath="Label"
+                        SelectedItem="{x:Bind ViewModel.SelectedSrPreset, Mode=TwoWay}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard x:Uid="SettingRrOverrideCard" IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE706;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ToggleSwitch
+                        OnContent=""
+                        OffContent=""
+                        MinWidth="0"
+                        IsOn="{x:Bind ViewModel.RrModelOverrideEnabled, Mode=TwoWay}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard x:Uid="SettingRrPresetCard" IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE9E9;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ComboBox
+                        MinWidth="310"
+                        ItemsSource="{x:Bind ViewModel.RrPresetOptions}"
+                        DisplayMemberPath="Label"
+                        SelectedItem="{x:Bind ViewModel.SelectedRrPreset, Mode=TwoWay}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard x:Uid="SettingFgOverrideCard" IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE945;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ToggleSwitch
+                        OnContent=""
+                        OffContent=""
+                        MinWidth="0"
+                        IsOn="{x:Bind ViewModel.FgModelOverrideEnabled, Mode=TwoWay}" />
+                </toolkit:SettingsCard>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,4,0,0">
+                <Button
+                    Style="{StaticResource AccentButtonStyle}"
+                    Command="{x:Bind ViewModel.ApplyDrsOverridesCommand}"
+                    IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE73E;" FontSize="14" />
+                        <TextBlock x:Uid="BtnApplyOverrides" />
+                    </StackPanel>
+                </Button>
+
+                <Button
+                    Command="{x:Bind ViewModel.ResetDrsOverridesCommand}"
+                    IsEnabled="{x:Bind ViewModel.IsDrsAvailable, Mode=OneWay}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE777;" FontSize="14" />
+                        <TextBlock x:Uid="BtnResetOverrides" />
+                    </StackPanel>
+                </Button>
+
+                <Button Command="{x:Bind ViewModel.LoadCommand}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE72C;" FontSize="14" />
+                        <TextBlock x:Uid="BtnReloadOverrides" />
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>
+

@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a bug, crash, or incorrect detection in NvCrate
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: Describe the issue clearly and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open NvCrate
+        2. Go to ...
+        3. Click ...
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      placeholder: e.g. Windows 11 24H2 (26100.xxxx)
+    validations:
+      required: true
+
+  - type: input
+    id: gpu_driver
+    attributes:
+      label: GPU and driver version
+      placeholder: e.g. RTX 4070, driver 621.47
+    validations:
+      required: true
+
+  - type: input
+    id: nvcrate_version
+    attributes:
+      label: NvCrate version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Screenshots or error details
+      description: Attach screenshots, stack traces, or relevant output if available.
+

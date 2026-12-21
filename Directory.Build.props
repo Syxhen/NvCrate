@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Product>NvCrate</Product>
+    <Authors>Syxhen</Authors>
+    <Copyright>Copyright (c) 2026 Syxhen</Copyright>
+    <Description>WinUI 3 utility for NVIDIA NGX OTA updates, per-game DLSS management, shader cache cleanup, and DriverStore inspection.</Description>
+    <PackageProjectUrl>https://github.com/Syxhen/NvCrate</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Syxhen/NvCrate</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+</Project>

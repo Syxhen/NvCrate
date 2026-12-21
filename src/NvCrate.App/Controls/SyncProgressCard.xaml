@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="NvCrate.App.Controls.SyncProgressCard"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Border Style="{StaticResource CardBorderStyle}">
+        <Grid ColumnSpacing="16" RowSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Grid.Row="0"
+                Grid.Column="0"
+                Text="{x:Bind StageText, Mode=OneWay}"
+                Style="{StaticResource BodyStrongTextBlockStyle}"
+                TextTrimming="CharacterEllipsis" />
+
+            <Button
+                Grid.Row="0"
+                Grid.Column="1"
+                x:Uid="BtnCancelSync"
+                Command="{x:Bind CancelCommand, Mode=OneWay}" />
+
+            <ProgressBar
+                Grid.Row="1"
+                Grid.ColumnSpan="2"
+                Minimum="0"
+                Maximum="100"
+                Value="{x:Bind ProgressPercent, Mode=OneWay}" />
+        </Grid>
+    </Border>
+</UserControl>
+

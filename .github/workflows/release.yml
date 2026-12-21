@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  package-and-release:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Restore
+        run: dotnet restore NvCrate.slnx -p:Platform=x64
+
+      - name: Run unit tests
+        run: dotnet test tests/NvCrate.Core.Tests/NvCrate.Core.Tests.csproj --no-restore -c Release -p:Platform=x64
+
+      - name: Publish and package win-x64 and win-arm64
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $appVersion = $tag.TrimStart('v')
+          $numericVersion = if ($appVersion -match '^(\d+\.\d+\.\d+)') { $Matches[1] } else { '1.0.0' }
+          New-Item -ItemType Directory -Force release-artifacts | Out-Null
+
+          function Find-Iscc {
+            $cmd = (Get-Command iscc -ErrorAction SilentlyContinue)?.Source
+            if ($cmd) { return $cmd }
+            foreach ($candidate in @(
+              'C:\Program Files (x86)\Inno Setup 6\ISCC.exe',
+              'C:\Program Files\Inno Setup 6\ISCC.exe'
+            )) {
+              if (Test-Path $candidate) { return $candidate }
+            }
+            return $null
+          }
+
+          $iscc = Find-Iscc
+          if (-not $iscc) {
+            choco install innosetup --no-progress -y
+            if ($LASTEXITCODE -ne 0) {
+              throw "Failed to install Inno Setup (exit code $LASTEXITCODE)."
+            }
+            $iscc = Find-Iscc
+            if (-not $iscc) {
+              throw 'ISCC.exe was not found after installing Inno Setup.'
+            }
+          }
+
+          foreach ($target in @(
+            @{ Platform = 'x64'; Rid = 'win-x64' },
+            @{ Platform = 'ARM64'; Rid = 'win-arm64' }
+          )) {
+            $outDir = "publish/$($target.Rid)"
+            dotnet publish src/NvCrate.App/NvCrate.App.csproj `
+              -c Release `
+              -p:Platform=$($target.Platform) `
+              -r $($target.Rid) `
+              --self-contained true `
+              -o $outDir
+            if ($LASTEXITCODE -ne 0) {
+              throw "dotnet publish failed for $($target.Rid) (exit code $LASTEXITCODE)."
+            }
+
+            $zipPath = "release-artifacts/NvCrate-$tag-$($target.Rid)-portable.zip"
+            Compress-Archive -Path "$outDir/*" -DestinationPath $zipPath -Force
+
+            & $iscc `
+              "/DMyAppVersion=$appVersion" `
+              "/DMyNumericVersion=$numericVersion" `
+              "/DMyArch=$($target.Rid)" `
+              "/DMySourceDir=..\publish\$($target.Rid)" `
+              "/DMyOutputDir=..\release-artifacts" `
+              "/DMyOutputBaseFilename=NvCrate-$tag-$($target.Rid)-setup" `
+              installer/NvCrate.iss
+            if ($LASTEXITCODE -ne 0) {
+              throw "Inno Setup failed for $($target.Rid) (exit code $LASTEXITCODE)."
+            }
+          }
+
+          $checksumLines = Get-ChildItem release-artifacts/*.exe, release-artifacts/*.zip | Sort-Object Name | ForEach-Object {
+            $hash = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($_.Name)"
+          }
+          $checksumLines | Set-Content -Path release-artifacts/SHA256SUMS.txt -Encoding ascii
+
+      - name: Attest build provenance
+        uses: actions/attest@v4
+        with:
+          subject-path: |
+            release-artifacts/*.exe
+            release-artifacts/*.zip
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release-artifacts/*.exe
+            release-artifacts/*.zip
+            release-artifacts/SHA256SUMS.txt
+          generate_release_notes: true
+

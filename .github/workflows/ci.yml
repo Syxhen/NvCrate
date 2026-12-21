@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Restore
+        run: dotnet restore NvCrate.slnx -p:Platform=x64
+
+      - name: Run unit tests
+        run: dotnet test tests/NvCrate.Core.Tests/NvCrate.Core.Tests.csproj --no-restore -c Release -p:Platform=x64 --verbosity minimal
+
+      - name: Build solution (Release x64)
+        run: dotnet build NvCrate.slnx --no-restore -c Release -p:Platform=x64 --verbosity minimal
+

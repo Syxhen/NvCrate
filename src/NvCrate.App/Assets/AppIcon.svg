@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
+<title>NvCrate</title>
+<path d="M128 12 230 70V186L128 244 26 186V70Z" fill="#101416" stroke="#101416" stroke-linejoin="round" stroke-width="12"/>
+<g id="crate">
+  <path fill="#101416" d="M128 12 230 70V186L128 244 26 186V70Z"/>
+  <path fill="#394447" d="M128 12 230 70 128 128 26 70Z"/>
+  <path fill="#b6f64c" d="M56.6 87.4 158.6 29.4 192.26 48.54 90.26 106.54Z"/>
+  <path fill="#b6f64c" transform="matrix(1.02 .58 0 1.16 26 70)" d="M0 0H31L70 50V0H100V100H69L30 50V100H0Z"/>
+  <path fill="#f4f6ed" transform="matrix(1.02 -.58 0 1.16 128 128)" d="M0 0H100V31H34V69H100V100H0Z"/>
+</g>
+</svg>
